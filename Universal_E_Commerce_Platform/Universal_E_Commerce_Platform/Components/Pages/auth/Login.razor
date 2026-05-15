@@ -1,21 +1,41 @@
-﻿<h3>Login</h3>
-<div class="mb-3">
-    <label>Email</label>
-    <InputText @bind-Value="model.Email"/>
+﻿@page "/login"
+@layout AuthLayout
+<div class="container-fluid login-wrapper d-flex align-items-center justify-content-center">
+    <div class="card shadow-lg border-0 p-4 login-card ">
+        <div class="card-body">
+            <div class="text-center mb-4">
+                <div class="login-icon-box bg-dark text-white rounded-circle mx-auto mb-3">
+                    <i class="bi bi-bag-check"></i>
+                </div>
+                <h2 class="fw-bold">Welcome Back</h2>
+                <p class="text-muted small">Sign in to access your dashboard</p>
+            </div>
+            <EditForm Model="loginModel" OnValidSubmit="HandleLogin">
+                <DataAnnotationsValidator/>
+                <div class="form-floating mb-3">
+                    <InputText id="email" @bind-Value="loginModel.Email" class="form-control" placeholder="name@example.com" />
+                    <label for="email">Email Address</label>
+                    <ValidationMessage For="@(() => loginModel.Email)" class="text-danger small" />
+                </div>
+                <div class="form-floating mb-4">
+                    <InputText type="password" id="pass" @bind-Value="loginModel.Password" class="form-control" placeholder="Password" />
+                    <label for="pass">Password</label>
+                    <ValidationMessage For="@(() => loginModel.Password)" class="text-danger small" />
+                </div>
+                <button type="submit" class="btn btn-dark w-100 py-3 fw-bold mb-3" disabled="@isProcessing">
+                    @if (isProcessing)
+                    {
+                        <span class="spinner-border spinner-border-sm me-2"></span>
+                    }
+                    else
+                    {
+                        <span>SIGN IN</span>
+                    }
+                </button>
+            </EditForm>
+            <div class="text-center">
+                <a href="#" class="text-decoration-none small text-secondary">Forgot Password?</a>
+            </div>
+        </div>
+    </div>
 </div>
-<div class="mb-3">
-    <label>Password</label>
-
-    <InputText @bind-Value="model.Password"
-               Type="password"
-               class="form-control" />
-</div>
-<button class="btn btn-primary"
-        @onclick="LoginUser">
-    Login
-</button>
-
-<p>@message</p>
-@code {
-
-}

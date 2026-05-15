@@ -72,8 +72,6 @@ D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\uwrx9wj2hr-{0}-abdmv1u4y3-abdmv1u4y3.gz
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\6s8s2td8bu-{0}-2i0r6wwb69-2i0r6wwb69.gz
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\aluyqk84n6-{0}-iz83ucvm53-iz83ucvm53.gz
-D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\xwzolsl6xm-{0}-jljl5ow45i-jljl5ow45i.gz
-D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\eam8aj02qp-{0}-jljl5ow45i-jljl5ow45i.gz
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\staticwebassets.build.json
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\staticwebassets.build.json.cache
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\staticwebassets.development.json
@@ -85,3 +83,6 @@ D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\Universal_E_Commerce_Platform.pdb
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\Universal_E_Commerce_Platform.genruntimeconfig.cache
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\ref\Universal_E_Commerce_Platform.dll
+D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\scopedcss\Components\Pages\auth\Login.razor.rz.scp.css
+D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\xwzolsl6xm-{0}-r4uc4im2mk-r4uc4im2mk.gz
+D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\eam8aj02qp-{0}-r4uc4im2mk-r4uc4im2mk.gz

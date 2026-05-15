@@ -26,8 +26,8 @@ build_property.EnableCodeStyleSeverity =
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = 
 
-[D:/blazor/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Components/Pages/auth/Login.razor]
-build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xhdXRoXExvZ2luLnJhem9y
+[D:/blazor/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Components/Layout/AuthLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcQXV0aExheW91dC5yYXpvcg==
 build_metadata.AdditionalFiles.CssScope = 
 
 [D:/blazor/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Components/Pages/Counter.razor]
@@ -69,3 +69,7 @@ build_metadata.AdditionalFiles.CssScope = b-wno5tmrogq
 [D:/blazor/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Components/Layout/ReconnectModal.razor]
 build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcUmVjb25uZWN0TW9kYWwucmF6b3I=
 build_metadata.AdditionalFiles.CssScope = b-ivpkr05xp3
+
+[D:/blazor/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Universal_E_Commerce_Platform/Components/Pages/auth/Login.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xhdXRoXExvZ2luLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-qvwtobh88y

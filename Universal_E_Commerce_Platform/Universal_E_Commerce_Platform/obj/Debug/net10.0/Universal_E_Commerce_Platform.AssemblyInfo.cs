@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Universal_E_Commerce_Platform")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3706681abb28cebb97d33fe00329f919f45d511e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b3070cacc4f26323074b3cc9e4a621ca7223fe4")]
 [assembly: System.Reflection.AssemblyProductAttribute("Universal_E_Commerce_Platform")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Universal_E_Commerce_Platform")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

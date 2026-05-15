@@ -361,3 +361,50 @@ main[b-8jcpsr5w0i] {
         opacity: 0;
     }
 }
+/* /Components/Pages/auth/Login.razor.rz.scp.css */
+/* Full screen centering */
+.login-wrapper[b-qvwtobh88y] {
+    min-height: 100vh;
+    background-color: #f8f9fa; /* Light grey for a clean look */
+}
+
+/* Card sizing and smooth entrance */
+.login-card[b-qvwtobh88y] {
+    max-width: 450px;
+    width: 100%;
+    border-radius: 24px; /* More rounded = more modern */
+    animation: fadeIn-b-qvwtobh88y 0.6s ease-out;
+}
+
+/* Custom icon styling */
+.login-icon-box[b-qvwtobh88y] {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+}
+
+/* Smooth hover for the button */
+.btn-dark[b-qvwtobh88y] {
+    transition: all 0.3s ease;
+    border-radius: 12px;
+}
+
+    .btn-dark:hover[b-qvwtobh88y] {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+@keyframes fadeIn-b-qvwtobh88y {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
