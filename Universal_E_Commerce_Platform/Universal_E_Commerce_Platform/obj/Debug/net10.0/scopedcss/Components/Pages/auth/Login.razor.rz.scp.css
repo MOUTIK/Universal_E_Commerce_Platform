@@ -1,46 +1,127 @@
-/* Full screen centering */
-.login-wrapper[b-qvwtobh88y] {
-    min-height: 100vh;
-    background-color: #f8f9fa; /* Light grey for a clean look */
-}
-
-/* Card sizing and smooth entrance */
-.login-card[b-qvwtobh88y] {
-    max-width: 450px;
-    width: 100%;
-    border-radius: 24px; /* More rounded = more modern */
-    animation: fadeIn-b-qvwtobh88y 0.6s ease-out;
-}
-
-/* Custom icon styling */
-.login-icon-box[b-qvwtobh88y] {
-    width: 60px;
-    height: 60px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.5rem;
-}
-
-/* Smooth hover for the button */
-.btn-dark[b-qvwtobh88y] {
-    transition: all 0.3s ease;
+/* Custom Input Styling */
+.custom-input[b-qvwtobh88y] {
+    border: 1px solid #e2e8f0;
     border-radius: 12px;
+    background-color: #f8fafc;
+    transition: all 0.2s ease;
 }
 
-    .btn-dark:hover[b-qvwtobh88y] {
-        transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    .custom-input:focus[b-qvwtobh88y] {
+        background-color: #fff;
+        border-color: #0f172a;
+        box-shadow: 0 0 0 4px rgba(15, 23, 42, 0.08);
     }
 
-@keyframes fadeIn-b-qvwtobh88y {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
+/* Premium CTA Register Button */
+.btn-register[b-qvwtobh88y] {
+    border: 2px solid #0f172a;
+    transition: all 0.3s ease;
+    background-color: transparent;
+}
+
+    .btn-register:hover[b-qvwtobh88y] {
+        background-color: #0f172a !important;
+        color: #fff !important;
+        transform: translateY(-1px);
+        box-shadow: 0 4px 12px rgba(15,23,42,0.15);
     }
 
-    to {
-        opacity: 1;
-        transform: translateY(0);
+/* Submit Button */
+.btn-submit[b-qvwtobh88y] {
+    border-radius: 12px;
+    transition: all 0.2s ease;
+}
+
+    .btn-submit:hover[b-qvwtobh88y] {
+        transform: translateY(-1px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
     }
+
+/* Right Canvas Background */
+.right-showcase[b-qvwtobh88y] {
+    background: radial-gradient(circle at bottom right, #fbaea6, #dce9f9);
+    z-index: 1;
+}
+
+/* --- AUTOMATED INFINITE MARQUEE LOGIC --- */
+
+/* Viewport Window Container */
+.product-slider-window[b-qvwtobh88y] {
+    overflow: hidden; /* Hides cards passing outside the layout boundary */
+    width: 100%;
+    position: relative;
+    padding: 1.5rem 0;
+}
+
+/* The Infinite Moving Track Container */
+.marquee-infinite-track[b-qvwtobh88y] {
+    display: flex;
+    gap: 2.5rem;
+    width: max-content; /* Critical: keeps all cards aligned in a straight line row */
+    animation: autoScrollLoop-b-qvwtobh88y 25s linear infinite; /* Loops smoothly and continuously */
+}
+
+/* High-End UX Detail: Pause the sliding action when customer points cursor */
+.product-slider-window:hover .marquee-infinite-track[b-qvwtobh88y] {
+    animation-play-state: paused;
+}
+
+/* Scaled Bento Card Setup */
+.product-bento-card-large[b-qvwtobh88y] {
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 32px;
+    padding: 1.5rem;
+    width: 440px; /* Large cinematic size */
+    flex-shrink: 0;
+    box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+    /* Subtle card pop up scale when hovering an item individually */
+    .product-bento-card-large:hover[b-qvwtobh88y] {
+        transform: translateY(-4px) scale(1.01);
+        background: rgba(255, 255, 255, 0.9);
+    }
+
+/* Expanded Image Space */
+.img-wrapper-large[b-qvwtobh88y] {
+    width: 100%;
+    height: 260px;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+    .img-wrapper-large img[b-qvwtobh88y] {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+.lead-text[b-qvwtobh88y] {
+    font-size: 1.05rem;
+    line-height: 1.5;
+}
+
+/* Keyframe Logic for Loop Mathematics */
+@keyframes autoScrollLoop-b-qvwtobh88y {
+    0% {
+        transform: translateX(0);
+    }
+     
+    100% {
+        /* Translates exactly halfway because the duplicate sequence matches perfectly */
+        transform: translateX(calc(-50% - 1.25rem));
+    }
+}
+
+.tracking-wide[b-qvwtobh88y] {
+    letter-spacing: 0.05em;
+}
+
+.tracking-tight[b-qvwtobh88y] {
+    letter-spacing: -0.03em;
 }

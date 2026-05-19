@@ -84,5 +84,5 @@ D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\Universal_E_Commerce_Platform.genruntimeconfig.cache
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\ref\Universal_E_Commerce_Platform.dll
 D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\scopedcss\Components\Pages\auth\Login.razor.rz.scp.css
-D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\xwzolsl6xm-{0}-r4uc4im2mk-r4uc4im2mk.gz
-D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\eam8aj02qp-{0}-r4uc4im2mk-r4uc4im2mk.gz
+D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\xwzolsl6xm-{0}-qu2vfh1qmw-qu2vfh1qmw.gz
+D:\blazor\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\Universal_E_Commerce_Platform\obj\Debug\net10.0\compressed\eam8aj02qp-{0}-qu2vfh1qmw-qu2vfh1qmw.gz

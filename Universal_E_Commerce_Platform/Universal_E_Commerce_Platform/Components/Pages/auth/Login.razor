@@ -1,41 +1,111 @@
 ﻿@page "/login"
 @layout AuthLayout
-<div class="container-fluid login-wrapper d-flex align-items-center justify-content-center">
-    <div class="card shadow-lg border-0 p-4 login-card ">
-        <div class="card-body">
-            <div class="text-center mb-4">
-                <div class="login-icon-box bg-dark text-white rounded-circle mx-auto mb-3">
-                    <i class="bi bi-bag-check"></i>
+
+
+<div class="container-fluid g-0 min-vh-100 overflow-hidden">
+    <div class="row g-0 min-vh-100">
+
+        <!-- LEFT COLUMN: AUTH FUNCTIONAL ZONE -->
+        <div class="col-lg-5 col-xl-4 d-flex align-items-center justify-content-center p-4 p-md-5 bg-white">
+            <div class="auth-box w-100">
+
+                <!-- Brand Header -->
+                <div class="mb-5">
+                    <h1 class="fw-bold tracking-tight text-dark">STORE.</h1>
+                    <p class="text-muted small">Welcome back! Please enter your details.</p>
                 </div>
-                <h2 class="fw-bold">Welcome Back</h2>
-                <p class="text-muted small">Sign in to access your dashboard</p>
-            </div>
-            <EditForm Model="loginModel" OnValidSubmit="HandleLogin">
-                <DataAnnotationsValidator/>
-                <div class="form-floating mb-3">
-                    <InputText id="email" @bind-Value="loginModel.Email" class="form-control" placeholder="name@example.com" />
-                    <label for="email">Email Address</label>
-                    <ValidationMessage For="@(() => loginModel.Email)" class="text-danger small" />
-                </div>
-                <div class="form-floating mb-4">
-                    <InputText type="password" id="pass" @bind-Value="loginModel.Password" class="form-control" placeholder="Password" />
-                    <label for="pass">Password</label>
-                    <ValidationMessage For="@(() => loginModel.Password)" class="text-danger small" />
-                </div>
-                <button type="submit" class="btn btn-dark w-100 py-3 fw-bold mb-3" disabled="@isProcessing">
-                    @if (isProcessing)
-                    {
-                        <span class="spinner-border spinner-border-sm me-2"></span>
-                    }
-                    else
-                    {
-                        <span>SIGN IN</span>
-                    }
-                </button>
-            </EditForm>
-            <div class="text-center">
-                <a href="#" class="text-decoration-none small text-secondary">Forgot Password?</a>
+
+                <!-- Form -->
+                <EditForm Model="loginModel" OnValidSubmit="HandleLogin">
+                    <DataAnnotationsValidator />
+
+                    <div class="form-floating mb-3">
+                        <InputText id="email" @bind-Value="loginModel.Email" class="form-control custom-input" placeholder="name@example.com" />
+                        <label for="email">Email Address</label>
+                        <ValidationMessage For="@(() => loginModel.Email)" class="text-danger small" />
+                    </div>
+
+                    <div class="form-floating mb-3">
+                        <InputText type="password" id="pass" @bind-Value="loginModel.Password" class="form-control custom-input" placeholder="Password" />
+                        <label for="pass">Password</label>
+                        <ValidationMessage For="@(() => loginModel.Password)" class="text-danger small" />
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mb-4">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="remember">
+                            <label class="form-check-label small text-secondary" for="remember">Remember me</label>
+                        </div>
+                        <a href="/forgot" class="small text-dark fw-semibold text-decoration-none hover-underline">Forgot Password?</a>
+                    </div>
+
+                    <button type="submit" class="btn btn-dark w-100 py-3 fw-bold tracking-wide shadow-sm btn-submit" disabled="@isProcessing">
+                        @if (isProcessing)
+                        {
+                            <span class="spinner-border spinner-border-sm me-2"></span>
+                        }
+                        else
+                        {
+                            <span>LOG IN</span>
+                        }
+                    </button>
+                </EditForm>
             </div>
         </div>
+
+        <!-- RIGHT COLUMN: PRODUCT SHOWCASE & REGISTER CTA -->
+        <div class="col-lg-7 col-xl-8 d-none d-lg-flex flex-column justify-content-between p-5 right-showcase position-relative">
+
+            <!-- Overlay Perfect Button (Register Link) -->
+            <div class="d-flex justify-content-end align-items-center w-100 position-relative z-3">
+                <span class="text-muted small me-3">New to our platform?</span>
+                <a href="/register" class="btn btn-outline-dark rounded-pill px-4 py-2 fw-semibold btn-register">
+                    Create an account <i class="bi bi-arrow-right ms-1"></i>
+                </a>
+            </div>
+
+            <!-- Auto-Scrolling Viewport Window -->
+            <div class="product-slider-window my-auto w-100">
+                <div class="marquee-infinite-track">
+
+                    <!-- First Set of Cards -->
+                    @foreach (var product in ShowcasedProducts)
+                    {
+                        <div class="product-bento-card-large">
+                            <div class="img-wrapper-large">
+                                <img src="@product.ImageUrl" alt="@product.Title" loading="lazy" />
+                            </div>
+                            <div class="card-details-large p-4">
+                                <span class="badge bg-dark text-white mb-2 px-3 py-2 rounded-pill">@product.Category</span>
+                                <h3 class="fw-bold text-dark mb-2">@product.Title</h3>
+                                <p class="text-secondary m-0 lead-text text-truncate">@product.Description</p>
+                            </div>
+                        </div>
+                    }
+
+                    <!-- Duplicate Set for Seamless Infinite Loop Linkage -->
+                    @foreach (var product in ShowcasedProducts)
+                    {
+                        <div class="product-bento-card-large" aria-hidden="true">
+                            <div class="img-wrapper-large">
+                                <img src="@product.ImageUrl" alt="@product.Title" loading="lazy" />
+                            </div>
+                            <div class="card-details-large p-4">
+                                <span class="badge bg-dark text-white mb-2 px-3 py-2 rounded-pill">@product.Category</span>
+                                <h3 class="fw-bold text-dark mb-2">@product.Title</h3>
+                                <p class="text-secondary m-0 lead-text text-truncate">@product.Description</p>
+                            </div>
+                        </div>
+                    }
+
+                </div>
+            </div>
+
+            <!-- Branding Footer Note -->
+            <div class="position-relative z-3">
+                <p class="text-muted small m-0">&copy; 2026 Premium E-com Experience. Powered by Blazor.</p>
+            </div>
+        </div>
+
     </div>
 </div>
